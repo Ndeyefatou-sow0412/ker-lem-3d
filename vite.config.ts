@@ -28,6 +28,7 @@ export default defineConfig(() => {
         },
       },
     ],
+    
     // Pre-bundle pre-installed React hook libraries at boot so lazy discovery
     // with HMR disabled cannot split React across mismatched .vite/deps hashes.
     optimizeDeps: {
@@ -46,5 +47,13 @@ export default defineConfig(() => {
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
+  };
+});
+export default defineConfig(() => {
+  return {
+    base: '/ker-lem-3d/',
+
+    // Garde ici tous tes paramètres existants :
+    // plugins, optimizeDeps, resolve, server...
   };
 });
