@@ -1,0 +1,6 @@
+{
+  "name": "Kër Lem — L'Expérience du Miel",
+  "description": "Expérience digitale immersive pour Kër Lem, miel artisanal pur du Sénégal récolté à Tambacounda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
