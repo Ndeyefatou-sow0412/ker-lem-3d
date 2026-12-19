@@ -33,9 +33,9 @@ export const STORYBOARD_REF_URL =
 
 export const SCENE_IMAGES: Record<SceneId, ResponsiveImageSet> = {
   hero: {
-    desktop: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
-    tablet: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
-    mobile: '/assets/aistudio/Honey_flowing_from_wooden_spoon_449f6979_6529980e.jpg',
+    desktop: 'public/assets/aistudio/honey-pour.webp',
+    tablet: 'public/assets/aistudio/honey-pour.webp',
+    mobile: 'public/assets/aistudio/honey-pour.webp',
     alt: 'Coulée dorée de miel pur Kër Lem tombant d’une cuillère en bois',
     objectPosition: {
       desktop: '50% 42%',
